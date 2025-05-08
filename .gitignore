@@ -11,4 +11,6 @@ wheels/
 
 # Misc
 training_data/
+*.pt
+*.npy
 
