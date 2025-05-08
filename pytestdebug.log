@@ -4,444 +4,444 @@ cwd=/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai
 args=('--debug',)
 
   pytest_cmdline_main [hook]
-      config: <_pytest.config.Config object at 0x100db3d40>
+      config: <_pytest.config.Config object at 0x1035dac60>
     pytest_plugin_registered [hook]
         plugin: <Session  exitstatus='<UNSET>' testsfailed=0 testscollected=0>
         plugin_name: session
-        manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+        manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
     finish pytest_plugin_registered --> [] [hook]
     pytest_configure [hook]
-        config: <_pytest.config.Config object at 0x100db3d40>
+        config: <_pytest.config.Config object at 0x1035dac60>
       pytest_plugin_registered [hook]
-          plugin: <_pytest.cacheprovider.LFPlugin object at 0x100fa1e20>
+          plugin: <_pytest.cacheprovider.LFPlugin object at 0x103a52d20>
           plugin_name: lfplugin
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
-          plugin: <_pytest.cacheprovider.NFPlugin object at 0x100d4faa0>
+          plugin: <_pytest.cacheprovider.NFPlugin object at 0x103a2f980>
           plugin_name: nfplugin
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
     early skip of rewriting module: faulthandler [assertion]
       pytest_plugin_registered [hook]
           plugin: <class '_pytest.legacypath.LegacyTmpdirPlugin'>
           plugin_name: legacypath-tmpdir
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
     early skip of rewriting module: pdb [assertion]
     early skip of rewriting module: cmd [assertion]
     early skip of rewriting module: code [assertion]
     early skip of rewriting module: codeop [assertion]
       pytest_plugin_registered [hook]
-          plugin: <_pytest.config.PytestPluginManager object at 0x1007fb740>
-          plugin_name: 4303337280
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          plugin: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
+          plugin_name: 4352527776
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
-          plugin: <_pytest.config.Config object at 0x100db3d40>
+          plugin: <_pytest.config.Config object at 0x1035dac60>
           plugin_name: pytestconfig
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.mark' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/mark/__init__.py'>
           plugin_name: mark
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.main' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/main.py'>
           plugin_name: main
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.runner' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/runner.py'>
           plugin_name: runner
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.fixtures' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/fixtures.py'>
           plugin_name: fixtures
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.helpconfig' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/helpconfig.py'>
           plugin_name: helpconfig
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.python' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/python.py'>
           plugin_name: python
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.terminal' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/terminal.py'>
           plugin_name: terminal
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.debugging' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/debugging.py'>
           plugin_name: debugging
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.unittest' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/unittest.py'>
           plugin_name: unittest
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.capture' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/capture.py'>
           plugin_name: capture
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.skipping' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/skipping.py'>
           plugin_name: skipping
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.legacypath' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/legacypath.py'>
           plugin_name: legacypath
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.tmpdir' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/tmpdir.py'>
           plugin_name: tmpdir
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.monkeypatch' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/monkeypatch.py'>
           plugin_name: monkeypatch
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.recwarn' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/recwarn.py'>
           plugin_name: recwarn
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.pastebin' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/pastebin.py'>
           plugin_name: pastebin
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.assertion' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/assertion/__init__.py'>
           plugin_name: assertion
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.junitxml' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/junitxml.py'>
           plugin_name: junitxml
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.doctest' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/doctest.py'>
           plugin_name: doctest
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.cacheprovider' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/cacheprovider.py'>
           plugin_name: cacheprovider
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.freeze_support' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/freeze_support.py'>
           plugin_name: freeze_support
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.setuponly' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/setuponly.py'>
           plugin_name: setuponly
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.setupplan' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/setupplan.py'>
           plugin_name: setupplan
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.stepwise' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/stepwise.py'>
           plugin_name: stepwise
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.warnings' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/warnings.py'>
           plugin_name: warnings
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.logging' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/logging.py'>
           plugin_name: logging
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.reports' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/reports.py'>
           plugin_name: reports
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.python_path' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/python_path.py'>
           plugin_name: python_path
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.unraisableexception' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/unraisableexception.py'>
           plugin_name: unraisableexception
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.threadexception' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/threadexception.py'>
           plugin_name: threadexception
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.faulthandler' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/faulthandler.py'>
           plugin_name: faulthandler
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <CaptureManager _method='fd' _global_capturing=<MultiCapture out=<FDCapture 1 oldfd=5 _state='suspended' tmpfile=<_io.TextIOWrapper name="<_io.FileIO name=6 mode='rb+' closefd=True>" mode='r+' encoding='utf-8'>> err=<FDCapture 2 oldfd=7 _state='suspended' tmpfile=<_io.TextIOWrapper name="<_io.FileIO name=8 mode='rb+' closefd=True>" mode='r+' encoding='utf-8'>> in_=<FDCapture 0 oldfd=3 _state='started' tmpfile=<_io.TextIOWrapper name='/dev/null' mode='r' encoding='utf-8'>> _state='suspended' _in_suspended=False> _capture_fixture=None>
           plugin_name: capturemanager
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
           plugin_name: session
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
-          plugin: <_pytest.cacheprovider.LFPlugin object at 0x100fa1e20>
+          plugin: <_pytest.cacheprovider.LFPlugin object at 0x103a52d20>
           plugin_name: lfplugin
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
-          plugin: <_pytest.cacheprovider.NFPlugin object at 0x100d4faa0>
+          plugin: <_pytest.cacheprovider.NFPlugin object at 0x103a2f980>
           plugin_name: nfplugin
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <class '_pytest.legacypath.LegacyTmpdirPlugin'>
           plugin_name: legacypath-tmpdir
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
-          plugin: <_pytest.terminal.TerminalReporter object at 0x100fa1b50>
+          plugin: <_pytest.terminal.TerminalReporter object at 0x103a88dd0>
           plugin_name: terminalreporter
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
-          plugin: <_pytest.logging.LoggingPlugin object at 0x1007caf90>
+          plugin: <_pytest.logging.LoggingPlugin object at 0x103a52480>
           plugin_name: logging-plugin
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
     finish pytest_configure --> [] [hook]
     pytest_sessionstart [hook]
         session: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
       pytest_plugin_registered [hook]
-          plugin: <_pytest.config.PytestPluginManager object at 0x1007fb740>
-          plugin_name: 4303337280
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          plugin: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
+          plugin_name: 4352527776
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
-          plugin: <_pytest.config.Config object at 0x100db3d40>
+          plugin: <_pytest.config.Config object at 0x1035dac60>
           plugin_name: pytestconfig
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.mark' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/mark/__init__.py'>
           plugin_name: mark
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.main' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/main.py'>
           plugin_name: main
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.runner' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/runner.py'>
           plugin_name: runner
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.fixtures' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/fixtures.py'>
           plugin_name: fixtures
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.helpconfig' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/helpconfig.py'>
           plugin_name: helpconfig
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.python' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/python.py'>
           plugin_name: python
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.terminal' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/terminal.py'>
           plugin_name: terminal
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.debugging' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/debugging.py'>
           plugin_name: debugging
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.unittest' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/unittest.py'>
           plugin_name: unittest
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.capture' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/capture.py'>
           plugin_name: capture
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.skipping' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/skipping.py'>
           plugin_name: skipping
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.legacypath' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/legacypath.py'>
           plugin_name: legacypath
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.tmpdir' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/tmpdir.py'>
           plugin_name: tmpdir
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.monkeypatch' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/monkeypatch.py'>
           plugin_name: monkeypatch
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.recwarn' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/recwarn.py'>
           plugin_name: recwarn
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.pastebin' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/pastebin.py'>
           plugin_name: pastebin
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.assertion' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/assertion/__init__.py'>
           plugin_name: assertion
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.junitxml' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/junitxml.py'>
           plugin_name: junitxml
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.doctest' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/doctest.py'>
           plugin_name: doctest
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.cacheprovider' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/cacheprovider.py'>
           plugin_name: cacheprovider
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.freeze_support' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/freeze_support.py'>
           plugin_name: freeze_support
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.setuponly' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/setuponly.py'>
           plugin_name: setuponly
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.setupplan' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/setupplan.py'>
           plugin_name: setupplan
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.stepwise' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/stepwise.py'>
           plugin_name: stepwise
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.warnings' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/warnings.py'>
           plugin_name: warnings
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.logging' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/logging.py'>
           plugin_name: logging
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.reports' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/reports.py'>
           plugin_name: reports
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.python_path' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/python_path.py'>
           plugin_name: python_path
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.unraisableexception' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/unraisableexception.py'>
           plugin_name: unraisableexception
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.threadexception' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/threadexception.py'>
           plugin_name: threadexception
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <module '_pytest.faulthandler' from '/Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv/lib/python3.12/site-packages/_pytest/faulthandler.py'>
           plugin_name: faulthandler
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <CaptureManager _method='fd' _global_capturing=<MultiCapture out=<FDCapture 1 oldfd=5 _state='suspended' tmpfile=<_io.TextIOWrapper name="<_io.FileIO name=6 mode='rb+' closefd=True>" mode='r+' encoding='utf-8'>> err=<FDCapture 2 oldfd=7 _state='suspended' tmpfile=<_io.TextIOWrapper name="<_io.FileIO name=8 mode='rb+' closefd=True>" mode='r+' encoding='utf-8'>> in_=<FDCapture 0 oldfd=3 _state='started' tmpfile=<_io.TextIOWrapper name='/dev/null' mode='r' encoding='utf-8'>> _state='suspended' _in_suspended=False> _capture_fixture=None>
           plugin_name: capturemanager
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
           plugin_name: session
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
-          plugin: <_pytest.cacheprovider.LFPlugin object at 0x100fa1e20>
+          plugin: <_pytest.cacheprovider.LFPlugin object at 0x103a52d20>
           plugin_name: lfplugin
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
-          plugin: <_pytest.cacheprovider.NFPlugin object at 0x100d4faa0>
+          plugin: <_pytest.cacheprovider.NFPlugin object at 0x103a2f980>
           plugin_name: nfplugin
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
           plugin: <class '_pytest.legacypath.LegacyTmpdirPlugin'>
           plugin_name: legacypath-tmpdir
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
-          plugin: <_pytest.terminal.TerminalReporter object at 0x100fa1b50>
+          plugin: <_pytest.terminal.TerminalReporter object at 0x103a88dd0>
           plugin_name: terminalreporter
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
-          plugin: <_pytest.logging.LoggingPlugin object at 0x1007caf90>
+          plugin: <_pytest.logging.LoggingPlugin object at 0x103a52480>
           plugin_name: logging-plugin
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_plugin_registered [hook]
-          plugin: <_pytest.fixtures.FixtureManager object at 0x100e23560>
+          plugin: <_pytest.fixtures.FixtureManager object at 0x103a897f0>
           plugin_name: funcmanage
-          manager: <_pytest.config.PytestPluginManager object at 0x1007fb740>
+          manager: <_pytest.config.PytestPluginManager object at 0x1036e4da0>
       finish pytest_plugin_registered --> [] [hook]
       pytest_report_header [hook]
-          config: <_pytest.config.Config object at 0x100db3d40>
+          config: <_pytest.config.Config object at 0x1035dac60>
           start_path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai
           startdir: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai
       finish pytest_report_header --> [['rootdir: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai', 'configfile: pyproject.toml'], ['using: pytest-8.3.5']] [hook]
@@ -470,17 +470,17 @@ args=('--debug',)
       pytest_make_collect_report [hook]
           collector: <Dir bec-sstai>
         pytest_ignore_collect [hook]
-            config: <_pytest.config.Config object at 0x100db3d40>
+            config: <_pytest.config.Config object at 0x1035dac60>
             collection_path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.git
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.git
         finish pytest_ignore_collect --> True [hook]
         pytest_ignore_collect [hook]
-            config: <_pytest.config.Config object at 0x100db3d40>
+            config: <_pytest.config.Config object at 0x1035dac60>
             collection_path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.github
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.github
         finish pytest_ignore_collect --> True [hook]
         pytest_ignore_collect [hook]
-            config: <_pytest.config.Config object at 0x100db3d40>
+            config: <_pytest.config.Config object at 0x1035dac60>
             collection_path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.gitignore
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.gitignore
         finish pytest_ignore_collect --> None [hook]
@@ -490,7 +490,12 @@ args=('--debug',)
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.gitignore
         finish pytest_collect_file --> [] [hook]
         pytest_ignore_collect [hook]
-            config: <_pytest.config.Config object at 0x100db3d40>
+            config: <_pytest.config.Config object at 0x1035dac60>
+            collection_path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.pytest_cache
+            path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.pytest_cache
+        finish pytest_ignore_collect --> True [hook]
+        pytest_ignore_collect [hook]
+            config: <_pytest.config.Config object at 0x1035dac60>
             collection_path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.python-version
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.python-version
         finish pytest_ignore_collect --> None [hook]
@@ -500,12 +505,12 @@ args=('--debug',)
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.python-version
         finish pytest_collect_file --> [] [hook]
         pytest_ignore_collect [hook]
-            config: <_pytest.config.Config object at 0x100db3d40>
+            config: <_pytest.config.Config object at 0x1035dac60>
             collection_path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/.venv
         finish pytest_ignore_collect --> True [hook]
         pytest_ignore_collect [hook]
-            config: <_pytest.config.Config object at 0x100db3d40>
+            config: <_pytest.config.Config object at 0x1035dac60>
             collection_path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/LICENSE
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/LICENSE
         finish pytest_ignore_collect --> None [hook]
@@ -515,7 +520,7 @@ args=('--debug',)
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/LICENSE
         finish pytest_collect_file --> [] [hook]
         pytest_ignore_collect [hook]
-            config: <_pytest.config.Config object at 0x100db3d40>
+            config: <_pytest.config.Config object at 0x1035dac60>
             collection_path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/README.md
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/README.md
         finish pytest_ignore_collect --> None [hook]
@@ -525,7 +530,7 @@ args=('--debug',)
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/README.md
         finish pytest_collect_file --> [] [hook]
         pytest_ignore_collect [hook]
-            config: <_pytest.config.Config object at 0x100db3d40>
+            config: <_pytest.config.Config object at 0x1035dac60>
             collection_path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/main.py
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/main.py
         finish pytest_ignore_collect --> None [hook]
@@ -535,7 +540,7 @@ args=('--debug',)
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/main.py
         finish pytest_collect_file --> [] [hook]
         pytest_ignore_collect [hook]
-            config: <_pytest.config.Config object at 0x100db3d40>
+            config: <_pytest.config.Config object at 0x1035dac60>
             collection_path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/pyproject.toml
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/pyproject.toml
         finish pytest_ignore_collect --> None [hook]
@@ -545,7 +550,7 @@ args=('--debug',)
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/pyproject.toml
         finish pytest_collect_file --> [] [hook]
         pytest_ignore_collect [hook]
-            config: <_pytest.config.Config object at 0x100db3d40>
+            config: <_pytest.config.Config object at 0x1035dac60>
             collection_path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/pytestdebug.log
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/pytestdebug.log
         finish pytest_ignore_collect --> None [hook]
@@ -555,7 +560,7 @@ args=('--debug',)
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/pytestdebug.log
         finish pytest_collect_file --> [] [hook]
         pytest_ignore_collect [hook]
-            config: <_pytest.config.Config object at 0x100db3d40>
+            config: <_pytest.config.Config object at 0x1035dac60>
             collection_path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/requirements.txt
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/requirements.txt
         finish pytest_ignore_collect --> None [hook]
@@ -565,7 +570,7 @@ args=('--debug',)
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/requirements.txt
         finish pytest_collect_file --> [] [hook]
         pytest_ignore_collect [hook]
-            config: <_pytest.config.Config object at 0x100db3d40>
+            config: <_pytest.config.Config object at 0x1035dac60>
             collection_path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/tests
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/tests
         finish pytest_ignore_collect --> None [hook]
@@ -574,7 +579,7 @@ args=('--debug',)
             parent: <Dir bec-sstai>
         finish pytest_collect_directory --> <Dir tests> [hook]
         pytest_ignore_collect [hook]
-            config: <_pytest.config.Config object at 0x100db3d40>
+            config: <_pytest.config.Config object at 0x1035dac60>
             collection_path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/uv.lock
             path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai/uv.lock
         finish pytest_ignore_collect --> None [hook]
@@ -599,13 +604,13 @@ args=('--debug',)
       finish pytest_collectreport --> [] [hook]
       pytest_collection_modifyitems [hook]
           session: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
-          config: <_pytest.config.Config object at 0x100db3d40>
+          config: <_pytest.config.Config object at 0x1035dac60>
           items: []
       finish pytest_collection_modifyitems --> [] [hook]
       pytest_collection_finish [hook]
           session: <Session  exitstatus=<ExitCode.OK: 0> testsfailed=0 testscollected=0>
         pytest_report_collectionfinish [hook]
-            config: <_pytest.config.Config object at 0x100db3d40>
+            config: <_pytest.config.Config object at 0x1035dac60>
             items: []
             start_path: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai
             startdir: /Users/jack/Library/Mobile Documents/com~apple~CloudDocs/Research/bec-sstai
@@ -619,11 +624,11 @@ args=('--debug',)
         session: <Session  exitstatus=<ExitCode.NO_TESTS_COLLECTED: 5> testsfailed=0 testscollected=0>
         exitstatus: 5
       pytest_terminal_summary [hook]
-          terminalreporter: <_pytest.terminal.TerminalReporter object at 0x100fa1b50>
+          terminalreporter: <_pytest.terminal.TerminalReporter object at 0x103a88dd0>
           exitstatus: 5
-          config: <_pytest.config.Config object at 0x100db3d40>
+          config: <_pytest.config.Config object at 0x1035dac60>
       finish pytest_terminal_summary --> [] [hook]
     finish pytest_sessionfinish --> [] [hook]
     pytest_unconfigure [hook]
-        config: <_pytest.config.Config object at 0x100db3d40>
+        config: <_pytest.config.Config object at 0x1035dac60>
     finish pytest_unconfigure --> [] [hook]
