@@ -5,29 +5,6 @@ from torch.utils.data import Dataset
 from tqdm import tqdm
 from concurrent.futures import ProcessPoolExecutor, as_completed
 
-def pad_and_move(data: np.ndarray, output_size: int, pad_value: float = 0) -> np.ndarray:
-    """
-    Adds padding to the data and moves the data randomly within the new padded area.
-    Used in the bec-sstai project (Single-shot thermometry of Bose--Einstein Condensates with AI).
-
-    Args:
-        data (np.ndarray): 2D array, the original data.
-        output_size (int): The size of one dimension (assuming square output).
-        pad_value (float): The value to be used for padding.
-    Returns:
-        np.ndarray: 2D array with the original data moved randomly within the padded area.
-    """
-    h, w = data.shape
-    padding = output_size - np.array(data.shape)
-    padding[padding < 0] = 0  # No negative padding
-    pad_top = np.random.randint(0, padding[0]+1)
-    pad_left = np.random.randint(0, padding[1]+1)
-    pad_bottom = padding[0] - pad_top
-    pad_right = padding[1] - pad_left
-    new_data = np.pad(data, ((pad_top, pad_bottom), (pad_left, pad_right)), 'constant', constant_values=pad_value)
-    return new_data
-
-
 def _load_single_folder(folder_path, grid_size):
     params_path = os.path.join(folder_path, "params.txt")
     if not os.path.exists(params_path):
