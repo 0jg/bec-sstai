@@ -21,7 +21,7 @@ scipy==1.13.1
 six==1.17.0
 sympy==1.14.0
 threadpoolctl==3.6.0
-torch==2.7.0
+torch==2.8.0
 tqdm==4.67.1
 typing-extensions==4.13.2
 zipp==3.21.0
